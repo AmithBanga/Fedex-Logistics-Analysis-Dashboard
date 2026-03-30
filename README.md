@@ -119,6 +119,44 @@ It also reduces the need to manually analyze large datasets by consolidating key
 - Enabled faster identification of delays and high-cost regions through interactive filtering and visuals  
 
 ---
+## Key Insights & Findings
+
+After analyzing the dataset and building the dashboard, several key patterns stood out:
+
+- The dataset included **7,745 total shipments** with a total freight spend of approximately **$67.3M**, highlighting the scale of logistics operations being analyzed.
+
+- Overall on-time delivery rate was around **85.6%**, indicating generally strong performance, but still leaving room for improvement in reliability.
+
+- Delivery performance varied significantly by shipment mode:
+  - **Air shipments performed best (~88.9% on-time)**
+  - **Truck shipments performed worst (~75.6% on-time)**
+  
+  This suggests a clear tradeoff between cost and reliability depending on the transportation method.
+
+- Freight spending was highly concentrated in a few countries. The top contributors included:
+  - Nigeria (~$14.1M)
+  - Rwanda (~$5.9M)
+  - Côte d'Ivoire (~$5.8M)
+  - Zambia (~$5.5M)
+  - Uganda (~$5.4M)
+
+  This indicates that a small number of regions drive a large portion of total logistics cost.
+
+- The average freight cost per KG was approximately **$38.33**, with noticeable variation across shipments, suggesting potential inefficiencies in shipment sizing or routing.
+
+- Schedule delays showed variability across shipments, with patterns suggesting certain shipment types or routes contribute more heavily to delays.
+
+---
+
+## What This Means
+
+- High reliance on a few countries for freight spend could present optimization opportunities or risk concentration  
+- Shipment mode selection has a clear impact on delivery performance  
+- Truck-based shipments may require process improvements due to lower on-time rates  
+- Freight cost per KG variability suggests opportunities for cost optimization  
+- The dashboard enables faster identification of these patterns compared to manual data review  
+
+---
 
 ## Project Preview
 <img width="1178" height="563" alt="Dashboard" src="https://github.com/user-attachments/assets/618a6f70-0d5d-48e0-a952-ed7e7b5c7f5e" />
